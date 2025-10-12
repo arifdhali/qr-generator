@@ -27,9 +27,8 @@ It allows users to generate QR codes for any URL and automatically stores them a
 
 ---
 
-## ⚙️ Installation & Setup
 
-### Screen Shot
+# 🖼️ Screen Shot
 
 <img width="1919" height="872" alt="Screenshot 2025-10-12 182946" src="https://github.com/user-attachments/assets/a62ce240-7b3f-4a37-b51f-d47816dd0562" />
 
